@@ -1,0 +1,28 @@
+{
+  "artifacts_root": "specs",
+  "locale": "HanS",
+  "adr": "specs/adr",
+  "knowledge": "specs/knowledge",
+  "files": [
+    "specs/product-backlog.md",
+    "specs/sprint-backlog.md",
+    "specs/status.md",
+    "specs/issues-log.md",
+    "specs/changes-log.md",
+    "specs/architecture.md",
+    "specs/release.md",
+    "specs/test-strategy.md",
+    "specs/req-spec.md",
+    "specs/tech-spec.md",
+    "specs/.secrets"
+  ],
+  "modules": [
+    {
+      "files": [
+        "specs/design.md",
+        "specs/stories.md",
+        "specs/tests.md"
+      ]
+    }
+  ]
+}
