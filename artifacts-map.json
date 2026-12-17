@@ -12,7 +12,6 @@
     "specs/architecture.md",
     "specs/release.md",
     "specs/test-strategy.md",
-    "specs/req-spec.md",
     "specs/.secrets"
   ],
   "modules": [

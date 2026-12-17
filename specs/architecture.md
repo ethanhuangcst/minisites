@@ -1,12 +1,11 @@
 # 架构 — minisites
 
-> **Purpose**：记录技术栈、系统边界与关键决策。页面要做什么写在 [`req-spec.md`](./req-spec.md)。待办与验收写在 [`product-backlog.md`](./product-backlog.md)。
+> **Purpose**：记录技术栈、系统边界与关键决策。页面要做什么写在 [`product-backlog.md`](./product-backlog.md)。
 > **Practices**：本文件是这份技术规格的唯一正文。
 
 | 文档 | 作用 |
 | --- | --- |
-| [`req-spec.md`](./req-spec.md) | 各 mini site 的页面内容与行为 |
-| [`product-backlog.md`](./product-backlog.md) | PBI、范围与验收 |
+| [`product-backlog.md`](./product-backlog.md) | 各 mini site 的页面内容、PBI 与验收 |
 | `specs/design.md`、`specs/stories.md`、`specs/tests.md` | 这一个模块的设计、用户故事和测试。这三份文件还没有写。 |
 | [`release.md`](./release.md) | 本地启动与上线顺序 |
 
@@ -93,7 +92,7 @@ flowchart LR
 
 ## 5. 设计原则
 
-1. **页面内容写在站点源码里。** 访客看到的文字写在该站点的 React 页面里。`req-spec.md` 中的文字块是 4businesses.ai 四个页签的原文。
+1. **页面内容写在站点源码里。** 访客看到的文字写在该站点的 React 页面里。`product-backlog.md` 里 4businesses.ai 的文字块是四个页签的原文。
 2. **页签和复制属于页面代码。** 页签切换和「复制」写在该站点的页面代码里。
 3. **动效随静态页一起发布。** React Bits 以组件源码进入该站点，构建后出现在静态页面里。一个站点可以只使用页签和复制，也可以再挂上 React Bits 组件。两种页面都从同一个 `dist/` 发出去。
 4. **下载地址沿用需求规格。** 下载链接使用需求规格里的现有地址。
